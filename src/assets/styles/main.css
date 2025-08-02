@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --ion-color-negro: #161616;
+  --ion-color-rojo: #c94d65;
+  --ion-color-amarillo: #e7c049;
+  --ion-color-verde: #92b35a;
+  --ion-color-azul: #1f6764;
+  --ion-font-family: 'Playfair Display', serif;
+  --font-caveat: 'Caveat', cursive;
+  --font-inter: 'Inter', sans-serif;
+}
+
+.font-caveat {
+  font-family: var(--font-caveat);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}
+
+.ion-color-negro {
+  --ion-color-base: var(--ion-color-negro);
+}
+
+.ion-color-rojo {
+  --ion-color-base: var(--ion-color-rojo);
+}
+
+.ion-color-amarillo {
+  --ion-color-base: var(--ion-color-amarillo);
+}
+
+.ion-color-verde {
+  --ion-color-base: var(--ion-color-verde);
+}
+
+.ion-color-azul {
+  --ion-color-base: var(--ion-color-azul);
+}
